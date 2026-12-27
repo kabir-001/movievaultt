@@ -22,6 +22,9 @@ export const metadata: Metadata = {
   description:
     'A dark, immersive streaming & discovery platform for cinephiles. Browse trending movies, top-rated TV shows, vertical teasers, trailers, and your personal watchlist.',
   keywords: ['movies', 'tv shows', 'streaming', 'tmdb', 'movievault', 'trailers', 'shorts'],
+  other: {
+    monetag: '56a8f4018b0ca41e90c46159bb0f7079',
+  },
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
