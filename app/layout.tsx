@@ -1,5 +1,6 @@
 import type { Metadata } from 'next';
 import { Inter, Outfit } from 'next/font/google';
+import Script from 'next/script';
 import './globals.css';
 import { Providers } from '@/components/Providers';
 import Navbar from '@/components/Navbar';
@@ -31,6 +32,12 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   return (
     <html lang="en" className={`${inter.variable} ${outfit.variable} dark`}>
       <body className="min-h-screen bg-obsidian-950 font-sans text-slate-100 antialiased selection:bg-red-600/35 selection:text-white">
+        <Script
+          src="https://quge5.com/88/tag.min.js"
+          data-zone="328375"
+          strategy="afterInteractive"
+          data-cfasync="false"
+        />
         <Providers>
           <div id="top" className="flex min-h-screen flex-col">
             <Navbar />
